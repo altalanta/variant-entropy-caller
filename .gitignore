@@ -1,0 +1,11 @@
+results/
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.tbi
+__pycache__/
+.env
+.pytest_cache/

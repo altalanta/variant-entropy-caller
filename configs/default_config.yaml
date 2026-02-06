@@ -1,0 +1,21 @@
+entropy_scan:
+  window_size: 120
+  window_step: 60
+  min_window_reads: 5
+  min_mapq: 20
+  entropy_z: 0.75
+  error_z: 1.0
+
+assembly:
+  kmer: 25
+  max_contigs: 30
+
+scoring:
+  novel_score: 0.7
+  low_conf_score: 0.4
+  weights:
+    allele_balance: 0.4
+    baseq: 0.15
+    mapq: 0.15
+    entropy: 0.2
+    assembly: 0.1
